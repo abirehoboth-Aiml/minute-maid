@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Minute Maid — Protein Snap Shop</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Titan+One&family=Caveat:wght@500&display=block" rel="stylesheet">
+<style>
+:root{--u:min(.0694444vw,.1111111svh);--ink:#3a1e1e;--cr:#fff8f3;--bg:#f7bdcb;--ease:cubic-bezier(.19,.75,.22,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{color:var(--ink);font:450 15px/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;background:radial-gradient(circle at 52% 47%,#ffffff1f,transparent 58%),var(--bg);transition:background-color .48s var(--ease);min-height:100svh;overflow:hidden}
+button,textarea{font:inherit;color:inherit}button{border:0;background:none;cursor:pointer}button:active{scale:.956}
+.pill{border:2px solid var(--ink);border-radius:99px;padding:10px 20px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:12px}.dark{background:var(--ink);color:var(--cr)}
+.fr{position:relative;width:calc(1440*var(--u));height:calc(900*var(--u));margin:auto}.a{position:absolute}
+.logo{font:clamp(30px,calc(50*var(--u)),62px)/1 "Titan One",sans-serif;transform:rotate(-8deg) skewX(-10deg);display:inline-block;transition:.24s}.logo:hover{transform:rotate(-12deg) scale(1.04)}
+header{left:calc(112*var(--u));right:calc(112*var(--u));top:0;height:calc(106*var(--u));display:flex;justify-content:space-between;align-items:center;z-index:3}
+#eye{top:calc(114*var(--u));width:100%;text-align:center;font-weight:800;font-size:calc(13.5*var(--u));letter-spacing:.16em;text-transform:uppercase}
+h1{font:400 calc(200*var(--u))/1 Anton,sans-serif;text-transform:uppercase;letter-spacing:-.022em}h1 span{position:absolute;white-space:nowrap}#l1{left:calc(102*var(--u));top:calc(231*var(--u))}#l2{right:calc(122*var(--u));top:calc(420*var(--u))}
+#burst{width:calc(572*var(--u));aspect-ratio:1;top:calc(118*var(--u));left:calc(var(--c,753)*var(--u) - 286*var(--u));transition:left .54s cubic-bezier(.2,.75,.24,1);pointer-events:none}.fl{animation:float 3s ease-in-out infinite alternate}@keyframes float{to{translate:0 -14px;rotate:4deg}}
+#seal{left:calc(1204*var(--u));top:calc(138*var(--u));width:calc(130*var(--u));rotate:9deg}
+#buy{left:calc(117*var(--u));top:calc(614*var(--u));width:calc(420*var(--u));min-width:300px}#desc{font-size:max(13px,calc(16.5*var(--u)));margin-bottom:16px}#tools{display:flex;gap:14px;align-items:center}
+#line{right:calc(86*var(--u));top:calc(660*var(--u));display:flex;align-items:flex-end;gap:calc(14*var(--u))}
+.foil{display:block;aspect-ratio:240/597}.foil svg{display:block;filter:drop-shadow(0 6px 5px #0003)}
+.pick{width:calc(90*var(--u))}.pick .foil{height:calc(150*var(--u));margin:auto;rotate:var(--r);transition:.34s cubic-bezier(.2,.86,.31,1.09)}.pick:hover .foil{rotate:0deg;transform:translateY(-12%) scale(1.15)}.pick[aria-pressed=true] .foil{transform:translateY(-9.5%) scale(1.2)}.pick[aria-pressed=true]:after{content:"";display:block;margin:8px auto 0;width:53%;height:8px;border-top:3px solid var(--ink);border-radius:50%;rotate:-4deg}
+.rnd{width:40px;height:40px;border:2px solid var(--ink);border-radius:50%;flex:none}.rnd:hover{background:var(--ink);color:var(--cr)}
+dialog{margin:0 0 0 auto;width:clamp(478px,42vw,566px);max-width:100%;height:100%;max-height:100%;border:0;background:var(--cr);color:var(--ink);padding:24px;overflow:auto}dialog[open]{animation:in .34s cubic-bezier(.2,.75,.24,1)}@keyframes in{from{transform:translateX(100%)}}dialog::backdrop{background:#3a121c5c;backdrop-filter:blur(3px)}
+h2{font:40px/1.1 Anton,sans-serif;text-transform:uppercase;margin:10px 0 14px}.row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;align-items:center}[aria-pressed=true].pill{background:var(--ink);color:var(--cr)}
+.carton{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;background:#f29ab2;padding:12px;border-radius:14px;border-bottom:14px solid var(--ink)}.slot{aspect-ratio:720/1790;border:2px dashed #3a1e1e66;border-radius:6px}.slot.f{border:0;animation:pack .45s cubic-bezier(.17,.89,.32,1.2) backwards}@keyframes pack{from{opacity:0;transform:translateY(-25%) rotate(-8deg) scale(1.16)}}
+textarea{width:100%;border:2px solid var(--ink);border-radius:14px;padding:12px;background:#fff}.note{font:22px Caveat,cursive;background:#f4b6c2;padding:18px;border-radius:12px;rotate:-2deg;margin:14px 0;min-height:70px;overflow-wrap:anywhere}
+@media(max-width:819px),(orientation:portrait){body{overflow:auto}.fr{width:100%;height:auto;min-height:100svh;display:flex;flex-direction:column;align-items:center;padding-bottom:24px;overflow-x:hidden}.a{position:static}header{display:flex;width:100%;padding:14px 5%}#eye{font-size:12px}
+h1{width:100%;font-size:min(18.5vw,9.6svh)}h1 span{position:static;display:block;padding:0 5%}#l2{text-align:right}#burst{position:relative;width:min(80vw,40svh);margin-top:max(-18vw,-9svh)}#seal{position:absolute;left:auto;right:5%;top:42%;width:min(21vw,96px)}
+#line{gap:2px;margin:8px 0 14px}.pick{width:14vw;max-width:70px}.pick .foil{height:min(24vw,120px)}#buy{width:min(90%,460px);min-width:0;text-align:center}#desc{font-size:15px}#tools{justify-content:center}dialog{width:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<main class="fr">
+<header class="a"><span class="logo">Minute Maid</span><button class="pill dark" data-act="box">My box <b id="count">0</b></button></header>
+<div class="a" id="eye">✱ Protein bar — <span id="num"></span></div>
+<h1><span class="a" id="l1"></span> <span class="a" id="l2"></span></h1>
+<div class="a" id="burst"></div>
+<svg class="a" id="seal" viewBox="0 0 140 140"><polygon id="star" fill="#d55575"/><g fill="#3a1e1e" font-family="Anton" font-size="31" text-anchor="middle"><text x="70" y="66">BEST</text><text x="70" y="96">SELLER</text></g><path d="M44 106q26-8 52 0" fill="none" stroke="#3a1e1e" stroke-width="3.4"/></svg>
+<div class="a" id="line"></div>
+<div class="a" id="buy"><p id="desc"></p><div id="tools"></div></div>
+</main>
+<dialog id="dr"></dialog>
+<script>
+const $=s=>document.querySelector(s),PRICE=150,red=matchMedia('(prefers-reduced-motion:reduce)').matches,ease='cubic-bezier(.19,.75,.22,1)';
+const F=[['Strawberry','Cocoa','#f7bdcb',753,'152057_d873c6c0-3b67-489b-841c-9c889f0cfb91','Freeze-dried strawberries folded into a cocoa-nib bar with a pink yoghurt coat. 20g plant protein.','milk, soya','2.388%',-11],
+['Toasted','Almond','#e8c2a6',769,'152218_b38d3ab7-7a66-49e6-a39b-1b8f3e3576ac','Slow-roasted almonds and a ribbon of almond butter in a crisp cocoa bar, dipped in milk chocolate. 20g protein.','almonds, milk, soya','26.346%',-6],
+['Blueberry','Oat','#d9b8e8',741,'152220_3a7d4a0b-943e-48dc-8494-1dcbef33688e','Toasted oats and whole blueberries pressed into a soft-baked bar under a lilac yoghurt coat. 18g protein.','oats, milk','50.112%',3],
+['Honey','Vanilla','#f6d38a',769,'152222_9193f8ad-c6e4-4ba0-9edd-40396148bdfd','A soft vanilla nougat centre with wildflower honey, dipped in a golden white-chocolate coat. 20g protein.','milk, soya, egg','73.814%',7],
+['Cookie','Dough','#b8ccf0',761,'152224_b85ee631-9a6f-447e-b93a-42fee6e8cd77','Chunky cookie dough and dark chocolate chips in a dark cocoa coat, with a swirl of vanilla cream. 20g protein.','gluten, milk, soya','97.708%',12]];
+/* drawn product art: coat, core, garnish */
+const C=[['#ee8fab','#7a4032','#d92d45'],['#8a4f2c','#c58a55','#b97a45'],['#9c7fd0','#d8b37c','#3f4f9e'],['#f3dfae','#f0b64a','#e89a12'],['#4a2a1d','#d9a866','#2a150e']];
+const P=(d,f,x='')=>`<path d="${d}" fill="${f}" ${x}/>`;
+function half(c,k){const top='M20 0H205L188 32L212 58L190 90L210 130H20Q0 130 0 110V20Q0 0 20 0Z';
+return `<g transform="translate(0 26)">${P(top,c[0])}${P(top,'#0006')}</g>${P(top,c[0])}${P(top,'url(#gl)')}${P('M205 0L188 32L212 58L190 90L210 130L172 122L160 90L180 60L158 34L175 6Z',c[1])}<circle cx="183" cy="40" r="9" fill="${c[2]}"/><circle cx="178" cy="96" r="11" fill="${c[2]}"/><path d="M22 30q25 40 45 0t45 45t45-10M30 95q30-25 55 5t55-5" fill="none" stroke="${k==4?'#d9a866':'#4a2a1d'}" stroke-width="7" stroke-linecap="round" opacity=".75"/>`}
+function bit(k,i){const c=C[k];if(i%3==0)return P('M-20-12L12-20L22 8L-8 20Z','#5a321f')+P('M-20-12L12-20L8-4L-14 2Z','#8a5436');
+if(k==0)return P('M0 30C-34 8-30-24 0-18C30-24 34 8 0 30Z',c[2])+P('M-14-20L0-13L14-22L0-30Z','#3f8f45')+'<g fill="#ffe08a"><circle cx="-9" r="2"/><circle cx="8" cy="6" r="2"/><circle cy="-5" r="2"/></g>';
+if(k==1)return P('M0-30C26-10 24 28 0 30C-24 28-26-10 0-30Z',c[2])+P('M0-30C26-10 24 28 0 30Z','#0002');
+if(k==3)return P('M0-30C20 0 24 22 0 26C-24 22-20 0 0-30Z',c[2])+'<ellipse cx="-7" cy="6" rx="4" ry="9" fill="#fff8"/>';
+return `<circle r="22" fill="${c[2]}"/><circle r="22" fill="url(#gl)"/><circle cx="4" cy="-9" r="4" fill="#0006"/>`}
+function burstArt(k){const c=C[k];const spots=[[105,125,1.5],[505,460,1.6],[250,90,.7],[470,100,.8],[90,390,.9],[190,490,.6],[540,300,.6],[340,520,.8],[60,260,.5],[400,60,.5]];
+return `<svg viewBox="0 0 600 600" width="100%" role="img" aria-label="${name(k)} chocolate protein bar snapped in two"><ellipse cx="300" cy="530" rx="190" ry="24" fill="#3a1e1e22"/>${spots.map(([x,y,s],i)=>`<g transform="translate(${x} ${y}) scale(${s})"><g class="bit" data-x="${300-x}" data-y="${300-y}"><g class="fl" style="animation-delay:-${i*.7}s">${bit(k,i)}</g></g></g>`).join('')}
+<path d="M255 330Q300 285 350 250M262 352Q320 335 345 285" fill="none" stroke="${c[2]}" stroke-width="13" stroke-linecap="round"/>
+<g transform="translate(75 390) rotate(-27)">${half(c,k)}</g><g transform="translate(525 205) rotate(155) translate(0 -20)">${half(c,k)}</g>
+${[...Array(22)].map((_,i)=>`<circle cx="${270+(i*47)%90-20}" cy="${260+(i*71)%110-10}" r="${2+i%4}" fill="${i%3?'#5a321f':c[1]}"/>`).join('')}</svg>`}
+function packArt(k){const c=C[k],ink=k==4?'#fff8f3':'#3a1e1e',z='M0 24'+[...Array(10)].map((_,i)=>`L${i*24+12} 4L${i*24+24} 24`).join('')+'V573'+[...Array(10)].map((_,i)=>`L${228-i*24} 593L${216-i*24} 573`).join('')+'Z';
+const t=(y,s,x,f="Anton",col=ink,w='')=>`<text x="120" y="${y}" text-anchor="middle" font-family="${f}" font-size="${s}" fill="${col}" ${w}>${x}</text>`;
+return `<svg viewBox="0 0 240 597" width="100%" height="100%">${P(z,c[0])}${t(145,48,'Minute','Titan One')}${t(198,48,'Maid','Titan One')}${t(262,34,F[k][0].toUpperCase())}${t(300,34,F[k][1].toUpperCase())}<g transform="translate(120 390) rotate(-18) scale(.72) translate(-105 -65)">${half(c,k)}</g>${t(520,32,'20G PROTEIN')}${P(z,'url(#gl)')}</svg>`}
+document.body.insertAdjacentHTML('afterbegin','<svg width="0" height="0" style="position:absolute"><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".05"/><stop offset=".25" stop-color="#fff" stop-opacity=".5"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></linearGradient></svg>');
+const name=i=>F[i][0]+' '+F[i][1],foil=i=>`<span class="foil">${packArt(i)}</span>`,money=n=>'₹'+n.toLocaleString('en-IN');
+function flyBits(){if(red)return;imgs[cur].querySelectorAll('.bit').forEach((g,i)=>g.animate([{transform:`translate(${g.dataset.x*.6}px,${g.dataset.y*.6}px) scale(.3) rotate(${i%2?40:-40}deg)`,opacity:0},{opacity:1,offset:.16},{transform:'none',opacity:1}],{duration:820,delay:70+i*18,easing:'cubic-bezier(.17,.89,.32,1.2)',fill:'backwards'}))}
+let cur=0,qty=1,box=Array(6).fill(null),hist=[],view='box',day=0,route=0,note='';
+$('#star').setAttribute('points',[...Array(36)].map((_,i)=>{const a=i*Math.PI/18,r=i%2?56:68;return(70+r*Math.sin(a))+','+(70-r*Math.cos(a))}).join(' '));
+const imgs=F.map((f,k)=>{const d=document.createElement('div');d.innerHTML=burstArt(k);return d});
+const anim=(el,k,d,e=ease)=>red||el.animate(k,{duration:d,easing:e});
+const filled=()=>box.filter(x=>x!==null);
+$('#line').innerHTML='<button class="rnd" data-act="prev" aria-label="Previous">←</button>'+F.map((f,i)=>`<button class="pick" data-act="go" data-v="${i}" aria-label="${name(i)}" title="${name(i)}${i==4?' · Sold out':''}" style="--r:${f[8]}deg">${foil(i)}</button>`).join('')+'<button class="rnd" data-act="next" aria-label="Next">→</button>';
+function hero(){const f=F[cur];document.body.style.backgroundColor=f[2];$('#burst').style.setProperty('--c',f[3]);$('#l1').textContent=f[0];$('#l2').textContent=f[1];$('#desc').textContent=f[5];$('#num').textContent=`0${cur+1} / 05`;$('#seal').style.display=cur?'none':'';
+$('#burst').replaceChildren(imgs[cur]);document.querySelectorAll('.pick').forEach((p,i)=>p.setAttribute('aria-pressed',i==cur));
+$('#tools').innerHTML=cur==4?'<b>✱ Sold out</b><button class="pill dark" data-act="go" data-v="1">Try Toasted Almond →</button>':`<span class="pill"><button data-act="less" aria-label="Fewer">−</button>${qty}<button data-act="more" aria-label="More">+</button></span><button class="pill dark" data-act="add">Add to box | ${money(PRICE*qty)}</button>`}
+function go(i,dir){i=(i+5)%5;if(i==cur)return anim($('#burst'),[{scale:1},{scale:1.033,rotate:'1.5deg'},{scale:1}],420);dir=dir||Math.sign(i-cur);cur=i;qty=1;hero();flyBits();
+anim($('#burst'),[{transform:`translateX(${dir*9}%) rotate(${dir*10}deg) scale(.88)`},{transform:'none'}],495);
+anim($('h1'),[{opacity:0,transform:'translateY(10%) rotate(2deg)'},{opacity:1,transform:'none'}],353);
+anim($('#desc'),[{opacity:.18,transform:'translateY(7px)'},{opacity:1,transform:'none'}],382)}
+function save(){hist.push([...box]);if(hist.length>32)hist.shift()}
+function fit(n){while(box.length<n&&box.length<18)box=box.concat(Array(6).fill(null))}
+function add(){if(filled().length+qty>18)return open('box');save();fit(filled().length+qty);for(let k=0;k<qty;k++)box[box.indexOf(null)]=cur;
+const b=$('#tools').getBoundingClientRect(),t=$('#count').getBoundingClientRect();
+if(!red){const p=document.createElement('div');p.innerHTML=foil(cur);p.style.cssText='position:fixed;left:0;top:0;width:36px;z-index:9;filter:drop-shadow(0 6px 6px #0004)';document.body.append(p);
+p.animate([{transform:`translate(${b.right-90}px,${b.top-28}px) rotate(-14deg) scale(.6)`,opacity:0},{transform:`translate(${b.right-60}px,${b.top-70}px) rotate(-8deg) scale(1.17)`,opacity:1,offset:.21},{transform:`translate(${t.x-10}px,${t.y-11}px) rotate(-18deg) scale(.36)`,opacity:0}],{duration:635,easing:'cubic-bezier(.35,.26,.28,1)'}).onfinish=()=>p.remove()}
+qty=1;hero();count();anim($('#count'),[{scale:1},{scale:1.36},{scale:1}],385);if(!box.includes(null))open('box')}
+function count(){$('#count').textContent=filled().length}
+function open(v){view=v;draw();if(!$('#dr').open)$('#dr').showModal()}
+const btn=(act,label,v='',on)=>`<button class="pill" data-act="${act}" data-v="${v}" ${on===undefined?'':'aria-pressed="'+on+'"'}>${label}</button>`;
+function draw(){const n=filled().length,sub=n*PRICE,fee=[35,55][route],d=new Date;const late=d.getHours()>=14&&day==0;if(late&&route==0)route=1;
+const carton=`<div class="carton">${box.map((x,i)=>x===null?'<span class="slot"></span>':`<button class="slot f" style="animation-delay:${i*38}ms" data-act="remove" data-v="${i}" aria-label="Remove ${name(x)}">${foil(x)}</button>`).join('')}</div>`;
+const lines=F.map((f,i)=>[i,filled().filter(x=>x==i).length]).filter(x=>x[1]).map(([i,c])=>`<div class="row">${c} × ${name(i)} <b style="margin-left:auto">${money(c*PRICE)}</b></div>`).join('');
+let h=btn('close','✕ Close');
+if(view=='box')h+=`<h2>My box</h2><div class="row">${[6,12,18].map(s=>btn('size',s+' bars',s,box.length==s)).join('')}</div>${carton}<p class="row">${n} of ${box.length} packed. Tap a pack to remove it.</p>${lines}<div class="row">${btn('mix','Fill with a mix')}${btn('undo','Undo')}${btn('empty','Empty box')}</div><h2>${money(sub)}</h2>${n?btn('view','Delivery →','delivery'):''}`;
+if(view=='delivery')h+=`<h2>Fresh to the doorstep.</h2><div class="row">${[0,1,2].map(i=>{const x=new Date(Date.now()+864e5*(i+1));return btn('day',i?x.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}):'Tomorrow',i,day==i)}).join('')}</div><div class="row">${late?'<s>Morning van · Closed</s>':btn('route','Morning van, 10 am – 1 pm, ₹35',0,route==0)}${btn('route','Evening courier, 5 – 8 pm, ₹55',1,route==1)}</div><div class="row">${btn('view','← Box','box')}${btn('view','Gift note →','note')}</div>`;
+if(view=='note')h+=`<h2>Gift note</h2><div class="note" id="pv"></div><textarea id="msg" rows="3" maxlength="120" placeholder="Six bars, six snack breaks. First one to the cupboard gets dibs!" aria-label="Gift message"></textarea><div class="row">${btn('view','← Delivery','delivery')}${btn('view','Review →','review')}</div>`;
+if(view=='review')h+=`<h2>Checkout preview</h2>${carton}${lines}<div class="row">Delivery <b style="margin-left:auto">${money(fee)}</b></div><div class="note" id="pv"></div><h2>Total ${money(sub+fee)}</h2><div class="row">${btn('view','← Edit','box')}${btn('view','Finish preview ✓','done')}</div>`;
+if(view=='done')h+=`<h2>Box preview complete!</h2>${carton}${lines}<p>Preview total <b>${money(sub+fee)}</b></p><div class="row">${btn('close','Done')}</div>`;
+$('#dr').innerHTML=h+'<p class="row">Local preview · Nothing will be charged or sent</p>';
+if($('#pv'))$('#pv').textContent=note||'From Minute Maid, with a crunch.';if($('#msg'))$('#msg').value=note}
+addEventListener('input',e=>{if(e.target.id=='msg'){note=e.target.value;$('#pv').textContent=note}});
+addEventListener('click',e=>{if(e.target==$('#dr'))return $('#dr').close();const t=e.target.closest('[data-act]');if(!t)return;const a=t.dataset.act,v=t.dataset.v;
+if(a=='go')return go(+v);if(a=='prev')return go(cur-1,-1);if(a=='next')return go(cur+1,1);
+if(a=='less'||a=='more'){qty=Math.max(1,Math.min(18,qty+(a=='more'?1:-1)));return hero()}
+if(a=='add')return add();if(a=='box')return open('box');if(a=='close')return $('#dr').close();
+if(a=='view')view=v;if(a=='day')day=+v;if(a=='route')route=+v;
+if(a=='remove'&&view=='box'){save();box[+v]=null}
+if(a=='size'){const k=filled();if(k.length<=+v){save();box=[...k,...Array(+v-k.length).fill(null)]}else alert('Remove some bars first to use a smaller box.')}
+if(a=='mix'){save();let i=0;box=box.map(x=>x===null?i++%4:x)}
+if(a=='empty'){save();box=box.map(()=>null)}if(a=='undo'&&hist.length)box=hist.pop();
+count();draw()});
+addEventListener('keydown',e=>{if($('#dr').open)return;if(e.key=='ArrowRight')go(cur+1,1);if(e.key=='ArrowLeft')go(cur-1,-1)});
+let last=0;addEventListener('wheel',e=>{if($('#dr').open||e.ctrlKey||document.body.scrollHeight>innerHeight+60)return;if(Date.now()-last<1100||Math.abs(e.deltaY)<8)return;last=Date.now();const s=Math.sign(e.deltaY);go(cur+s,s)},{passive:true});
+let p;addEventListener('pointerdown',e=>p=[e.clientX,e.clientY]);addEventListener('pointerup',e=>{if(!p||$('#dr').open||e.target.closest('button'))return;const x=e.clientX-p[0],y=e.clientY-p[1];if(Math.abs(x)>Math.max(45,1.65*Math.abs(y)))go(cur+(x<0?1:-1),x<0?1:-1)});
+hero();flyBits();
+</script></body></html>
